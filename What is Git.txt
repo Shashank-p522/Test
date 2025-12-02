@@ -1,0 +1,21 @@
+What is Git ?
+  Git is technology used to keep track of you project files with your team.
+  Suppose you have a project folder, and you make a change on one of the file, then git remembers:
+    * What you changed
+    * When you changed
+    * You changed (remembers who changed)
+  Bonus: you can anytime go back to any to version. Git makes things organized.
+
+
+
+CAUTION : Git != GitHub
+
+
+What is GitHub Server ?
+  GitHub is a Git server, its an implementation of Git, you store your Project folder on their (Git's)
+  server and give access to your team members to work on it
+  Other Git servers : GitLab, Gitea, BitBucket ..... BUT WE WILL USE GITHUB !!
+
+There are many more features of GitHub, But don't worry !! No need to make notes for Git and mug up,
+Its just a matter of familiarity, you will get adjusted with time if you keep using it.
+
