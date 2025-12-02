@@ -1,0 +1,27 @@
+How to install and setup Git and GitHub
+NOTE : You need both Git and GitHub, not anyone 
+
+Refer to these videos:
+Part-1 : https://youtu.be/hrTQipWp6co?si=sSNy7S-W2QuRr5dV
+Part-2 : https://youtu.be/1ibmWyt8hfw?si=46abvL3Ybb1CGfW0
+
+
+
+Terminal on Mac
+Command shell on Windows
+
+
+
+Wait what is terminal ? 
+Suppose you want to do something .... say open a folder for example
+you can ofcrs move your cursor on it and open it, that works because
+the developers have simplified that process. But you can also talk to
+computer directly when you have to do more specific things which are
+not simplified ... 
+BONUS: talking directly is also much faster than simplified processes
+of talking to computer
+Oh Terminal ! Terminal is the place where you can talk directly 
+
+Shells are like are languages you use to talk at the terminal:
+Default shell on Mac = zsh (others : bash, fish etc)
+Default shell on Windows = PowerShell (others : cmd, gitbash etc)
